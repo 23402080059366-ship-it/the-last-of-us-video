@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <title>Página Bootstrap</title>
+</head>
+
+<body style="background-color: #385E44;">
+
+  <!-- Barra de navegación -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="https://thelastofus.fandom.com/es/wiki/The_Last_of_Us">The Last of Us</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page"
+              href="https://thelastofus.fandom.com/es/wiki/Cronolog%C3%ADa">Cronología</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="https://www.hbomax.com/mx/es/shows/last-of-us/93ba22b1-833e-47ba-ae94-8ee7b9eefa9a">Serie</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Juegos</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="https://www.playstation.com/es-mx/games/the-last-of-us-part-i/">The Last of Us 1</a></li>
+              <li><a class="dropdown-item" href="https://www.playstation.com/es-mx/games/the-last-of-us-part-ii/">The Last of Us 2</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="https://www.playstation.com/es-mx/the-last-of-us/">Comprar ambos aquí</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">PlayStation</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carrusel -->
+  <div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://i.blogs.es/ad1314/mhbyl4nzgrf6xcxdhsdfbhofwe/1366_2000.jpeg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2022/09/02/16621137984042.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://static0.thegamerimages.com/wordpress/wp-content/uploads/2021/07/joel-and-ellie-last-of-us-(2).jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2020/06/analisis-last-us-parte-ii-1964615.jpg?tf=3840x" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://img.asmedia.epimg.net/resizer/v2/5K3MJKI7D5G47DSFBNA7LM7DNU.jpg?auth=f8bb25ac949e322036ec01f7bc61165aa26f27f1d3ddccd524a6e331537a72a1&width=1472&height=828&smart=true"
+          class="d-block w-100" alt="...">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Contenido con columnas -->
+  <div class="container mt-5">
+    <!-- Fila con 3 columnas -->
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="p-3 border bg-light rounded">
+          <h4>Joel</h4>
+          <img src="https://static.wikia.nocookie.net/thelastofus/images/d/d1/Part_I_Joel_infobox.png/revision/latest/scale-to-width/360?cb=20230215182931"
+            class="img-fluid rounded mb-3" alt="Joel">
+          <p><a href="https://static.wikia.nocookie.net/thelastofus/images/d/d1/Part_I_Joel_infobox.png/revision/latest/scale-to-width/360?cb=20230215182931">Joel Miller</a> es el protagonista de The Last of Us, un sobreviviente marcado por la muerte de su hija Sarah. Convertido en contrabandista, lleva una vida dura y sin esperanza hasta que conoce a Ellie, con quien redescubre su lado humano y paterno. Su carácter complejo lo lleva a tomar decisiones morales difíciles, como mentir para protegerla.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 border bg-light rounded">
+          <h4>Ellie</h4>
+          <img src="https://static.wikia.nocookie.net/thelastofus/images/5/50/Ellie_Jackson_shoulder_infobox.jpg/revision/latest?cb=20230307144742&path-prefix=es"
+            class="img-fluid rounded mb-3" alt="Ellie">
+          <p>La historia de <a href="https://thelastofus.fandom.com/es/wiki/Ellie_Williams">Ellie</a> en The Last of Us se centra en su infancia en una zona de cuarentena militar, su descubrimiento de su inmunidad al hongo Cordyceps, y su viaje a través de Estados Unidos con Joel. Tras ser mordida por un infectado pero no sucumbir a la infección, se convierte en la clave para una posible cura, llevando a su relación fundamental con Joel.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-3 border bg-light rounded">
+          <h4>El mundo</h4>
+          <img src="https://cdnb.artstation.com/p/assets/covers/images/030/264/613/large/balazs-agoston-crater-island-thumbnail-02.jpg?1600096809"
+            class="img-fluid rounded mb-3" alt="Mundo de The Last of Us">
+          <p>La <a href="https://thelastofus.fandom.com/wiki/The_Last_of_Us#:~:text=Trama-,Historia%20de%20fondo%20y%20ambientaci%C3%B3n,al%20ej%C3%A9rcito%20y%20fomentan%20levantamientos.">historia</a> del mundo de The Last of Us se desarrolla en un Estados Unidos postapocalíptico, veinte años después de una pandemia provocada por el hongo Cordyceps.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="my-4"></div>
+
+    <!-- Fila con 2 columnas -->
+    <div class="row g-4 text-center">
+      <div class="col-md-6">
+        <div class="p-3 border bg-light rounded">
+          <h4>La serie</h4>
+          <img src="https://hips.hearstapps.com/hmg-prod/images/the-last-of-us-hbo-1672749554.jpg" class="img-fluid rounded mb-3" alt="Serie HBO">
+          <p>The Last of Us es una aclamada serie de televisión de drama post-apocalíptico de <a href="https://www.hbomax.com/mx/es/shows/last-of-us/93ba22b1-833e-47ba-ae94-8ee7b9eefa9a">HBO</a>, que muestra la lucha por la supervivencia en un mundo devastado.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="p-3 border bg-light rounded">
+          <h4>Los infectados</h4>
+          <img width="98%" src="https://static.wikia.nocookie.net/thelastofus/images/a/ac/Chasqueador1.png/revision/latest?cb=20230111193501&path-prefix=es" class="img-fluid rounded mb-3">
+          <p>En The Last of Us, los <a href="https://thelastofus.fandom.com/es/wiki/Infectados">infectados</a> pasan por varias etapas: corredores, acechadores, chasqueadores, gordinflones, tambaleantes y el temible Rey Rata.</p>
+        </div>
+      </div>
+    </div>
+
+    <!--Lista y botón con alerta -->
+    <div class="mt-5 p-4 border bg-light rounded text-center">
+      <h4>Tipos de infectados</h4>
+      <ul class="list-group list-group-flush mb-3 text-start">
+        <li class="list-group-item">🧠 Corredores - Rápidos y violentos</li>
+        <li class="list-group-item">👀 Acechadores - Se esconden y atacan sigilosamente</li>
+        <li class="list-group-item">🎧 Chasqueadores - Ciegos, usan ecolocalización</li>
+        <li class="list-group-item">💪 Gordinflones - Fuertes, lanzan esporas</li>
+        <li class="list-group-item">☠️ Tambaleantes - Expulsan ácido</li>
+        <li class="list-group-item">👹 Rey Rata - Fusión monstruosa de varios infectados</li>
+      </ul>
+
+      <button style="background-color:#385E44; border-color:#385E44 ;" class="btn btn-primary" onclick="mostrarAlerta()"> ¡Dato Importante!</button>
+
+      <div id="alerta" class="alert alert-success mt-3 d-none" role="alert">
+        ¡Debes tener cuidado! Los infectados pueden aparecer en cualquier lugar.
+      </div>
+    </div>
+
+    <!-- Formulario de contacto -->
+    <div class="mt-5 p-4 border bg-light rounded">
+      <h4 class="text-center mb-4">Contacto</h4>
+        <form action="guardar.php" method="POST" accept-charset="utf-8">
+
+        
+
+
+
+        <div class="mb-3">
+          <label for="usuario" class="form-label">Usuario</label>
+          <input type="text" class="form-control" name="usu" id="usuario" placeholder="Ingresa tu usuario" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" name="nom" id="nombre" placeholder="Ingresa tu nombre" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="edad" class="form-label">Edad</label>
+          <input type="number" class="form-control" name="ed" id="edad" placeholder="Ingresa tu edad" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="numero" class="form-label">Numero</label>
+          <input type="number" class="form-control" name="num" id="numero" placeholder="Ingresa tu numero" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" name="em" class="form-control" id="email" placeholder="nombre@ejemplo.com" required>
+        </div>
+
+
+        <div class="mb-3">
+          <label for="direccion" class="form-label">Direccion</label>
+          <input type="text" class="form-control" name="dire" id="direccion" placeholder="Ingresa tu direccion" required>
+        </div>
+       
+        <div class="text-center">
+          <button type="submit" class="btn btn-success px-4" style="background-color:#385E44; border-color:#385E44;">Enviar</button>
+          <br>
+          <br>
+          <button type="submit" class="btn btn-success px-4" style="background-color:#385E44; border-color:#385E44;"> <a href="mostrar.php">Ver BD</a> </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function mostrarAlerta() {
+      const alerta = document.getElementById("alerta");
+      alerta.classList.toggle("d-none");
+    }
+  </script>
+
+</body>
+</html>
